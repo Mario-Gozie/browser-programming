@@ -3,116 +3,533 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mario Gozie - Portfolio | Semantic HTML Assignment</title>
+    <meta name="description" content="Oguedoihu Chigozirim - Professional Web Developer Portfolio">
+    <title>Chigozirim Oguedoihu | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Skip link for accessibility - REQUIRED -->
-    <a href="#main-content" id="skip-to-content">Skip to main content</a>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+    </div>
 
-    <!-- 1️⃣ Header Section - REQUIRED -->
-    <header>
-        <h1>Mario Gozie</h1>
-        <p><strong>Computer Science Student</strong> | Browser Programming Course</p>
-        <p>I'm passionate about web development and currently focusing on semantic HTML, accessibility, and clean code practices.</p>
-        <p>📍 Studying remotely | 💻 Using Linux Mint Cinnamon on HP Laptop</p>
-    </header>
-
-    <main id="main-content">
-        <!-- 2️⃣ Portfolio / Works Section - REQUIRED -->
-        <section id="portfolio">
-            <h2>My Portfolio & Works</h2>
-            
-            <article class="project">
-                <h3>Semantic HTML Portfolio</h3>
-                <figure>
-                    <img src="https://via.placeholder.com/600x400/4a6fa5/ffffff?text=Portfolio+Screenshot" 
-                         alt="Screenshot of my semantic HTML portfolio project showing clean structure" 
-                         width="600" height="400">
-                    <figcaption>Current assignment: Building a semantic HTML portfolio</figcaption>
-                </figure>
-                <p>This portfolio demonstrates proper use of semantic HTML elements for accessibility and structure.</p>
-                <p><a href="https://github.com/mario-gozie/browser-programming" target="_blank">View on GitHub →</a></p>
-            </article>
-
-            <article class="project">
-                <h3>Web Development Learning</h3>
-                <figure>
-                    <iframe width="560" height="315" 
-                            src="https://www.youtube.com/embed/UB1O30fR-EE" 
-                            title="YouTube video: HTML Crash Course For Absolute Beginners" 
-                            frameborder="0" 
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen>
-                    </iframe>
-                    <figcaption>HTML tutorial video that inspired my learning journey</figcaption>
-                </figure>
-                <p>Educational content I follow to improve my web development skills.</p>
-            </article>
-
-            <article class="project">
-                <h3>Linux Environment Setup</h3>
-                <figure>
-                    <img src="https://via.placeholder.com/600x400/2d5e27/ffffff?text=Linux+Terminal" 
-                         alt="Linux Mint terminal showing development setup and commands" 
-                         width="600" height="400">
-                    <figcaption>My development environment on Linux Mint Cinnamon</figcaption>
-                </figure>
-                <p>Customized Linux Mint setup for web development workflow.</p>
-                <p><a href="https://github.com" target="_blank">Project Repository →</a></p>
-            </article>
-        </section>
-
-        <!-- 3️⃣ Areas of Interest Section - REQUIRED -->
-        <section id="interests">
-            <h2>Areas of Interest</h2>
-            
-            <article>
-                <h3>Academic & Professional Interests</h3>
-                <ul>
-                    <li>Web Accessibility & Semantic HTML</li>
-                    <li>Front-End Development</li>
-                    <li>Linux System Administration</li>
-                    <li>Browser Technologies</li>
-                    <li>Responsive Web Design</li>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#home">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">Chigozirim</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </a>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
-            </article>
+            </div>
+        </div>
+    </nav>
 
-            <article>
-                <h3>Technology Stack</h3>
-                <ul>
-                    <li><strong>Languages:</strong> HTML5, CSS3, JavaScript, Python</li>
-                    <li><strong>Tools:</strong> Git, VS Code, Linux Terminal, Firefox DevTools</li>
-                    <li><strong>Platforms:</strong> Linux Mint Cinnamon, GitHub, Netlify</li>
-                    <li><strong>Focus:</strong> Semantic markup, accessibility standards</li>
-                </ul>
-            </article>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">Hello, I'm</span>
+                        <span class="name">Oguedoihu Chigozirim</span>
+                        <span class="role-wrapper">
+                            <span class="role">Web Developer</span>
+                            <span class="cursor">|</span>
+                        </span>
+                    </h1>
+                    <p class="hero-description">
+                        I craft beautiful, responsive, and functional websites that bring ideas to life. 
+                        Specializing in modern web technologies and user-centered design.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="CodePen">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="floating-icon icon-1"><i class="fab fa-html5"></i></div>
+                        <div class="floating-icon icon-2"><i class="fab fa-css3-alt"></i></div>
+                        <div class="floating-icon icon-3"><i class="fab fa-js"></i></div>
+                        <div class="floating-icon icon-4"><i class="fab fa-react"></i></div>
+                        <div class="code-illustration">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
 
-            <article>
-                <h3>Personal Interests & Hobbies</h3>
-                <ul>
-                    <li>Open source software exploration</li>
-                    <li>Linux desktop customization</li>
-                    <li>Learning new programming paradigms</li>
-                    <li>Technical writing and documentation</li>
-                    <li>Problem-solving challenges</li>
-                </ul>
-            </article>
-        </section>
-    </main>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://via.placeholder.com/400x500" alt="Chigozirim Oguedoihu">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>I'm a Passionate Web Developer</h3>
+                    <p class="lead">
+                        With a keen eye for detail and a passion for creating seamless user experiences, 
+                        I transform ideas into elegant digital solutions.
+                    </p>
+                    <p>
+                        My journey in web development began with a curiosity about how things work on the web. 
+                        Today, I specialize in building responsive, accessible, and performance-optimized websites 
+                        using the latest technologies and best practices.
+                    </p>
+                    <p>
+                        I believe in writing clean, maintainable code and staying updated with the ever-evolving 
+                        web development landscape. Whether it's a simple landing page or a complex web application, 
+                        I approach every project with dedication and creativity.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4 class="stat-number" data-target="50">0</h4>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-number" data-target="3">0</h4>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-number" data-target="35">0</h4>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- 4️⃣ Footer Section - REQUIRED -->
-    <footer>
-        <h2>Connect With Me</h2>
-        <nav aria-label="Social media and contact links">
-            <ul>
-                <li><a href="https://github.com/mario-gozie" target="_blank" rel="noopener">GitHub Profile</a></li>
-                <li><a href="https://linkedin.com/in/mariogozie" target="_blank" rel="noopener">LinkedIn Profile</a></li>
-                <li><a href="https://twitter.com/mario_gozie" target="_blank" rel="noopener">Twitter Profile</a></li>
-                <li><a href="mailto:mario.gozie@student.example.edu">Email Contact</a></li>
-            </ul>
-        </nav>
-        <p>&copy; 2026 Mario Gozie. Created for Browser Programming Course - Lecture 02.</p>
-        <p><small>This page uses semantic HTML with no CSS styling as per assignment requirements.</small></p>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="92"></div>
+                    </div>
+                    <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-sass"></i>
+                    </div>
+                    <h3>SASS</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="87"></div>
+                    </div>
+                    <span class="skill-percent">87%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>MongoDB</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="78"></div>
+                    </div>
+                    <span class="skill-percent">78%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack e-commerce solution with payment integration, user authentication, and admin dashboard.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 2">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API</span>
+                        </div>
+                        <h3>Weather App</h3>
+                        <p>Real-time weather application with location detection and 7-day forecast using OpenWeather API.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 3">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <h3>Portfolio Template</h3>
+                        <p>Modern, responsive portfolio template with smooth animations and dark mode support.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 4">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <h3>Task Manager</h3>
+                        <p>Collaborative task management app with real-time updates and team collaboration features.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 5">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Chart.js</span>
+                        </div>
+                        <h3>Analytics Dashboard</h3>
+                        <p>Interactive analytics dashboard with data visualization and export functionality.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400" alt="Project 6">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JS</span>
+                        </div>
+                        <h3>Restaurant Website</h3>
+                        <p>Modern restaurant website with online reservation system and menu management.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Offer</span>
+                <h2 class="section-title">My Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom website development using modern technologies and best practices for optimal performance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first, responsive websites that look great on all devices and screen sizes.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered design approach to create intuitive and engaging user interfaces.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>Search engine optimization to improve your website's visibility and ranking.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Website Maintenance</h3>
+                    <p>Ongoing support and maintenance to keep your website running smoothly and securely.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Performance Optimization</h3>
+                    <p>Speed and performance optimization for faster loading times and better user experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>Have a project in mind or just want to chat? Feel free to reach out. I'm always open to discussing new projects and opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>chigozirim@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+234 XXX XXX XXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Chigozirim</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">
+                    Crafting digital experiences with passion and precision.
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-codepen"></i></a>
+                </div>
+                <p class="copyright">
+                    &copy; 2024 Oguedoihu Chigozirim. All rights reserved.
+                </p>
+            </div>
+        </div>
     </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 </body>
 </html>
