@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Shelflife</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>My Portfolio</h1>
+            <button id="themeToggle" class="theme-btn">Toggle Theme</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Semantic HTML, Accessibility</p>
+                </div>
+                <div class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Flexbox, Grid, Animations</p>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM Manipulation, Async</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Data Structures, Flask, Automation</p>
+                </div>
+                <div class="skill-card">
+                    <h3>IoT</h3>
+                    <p>MQTT, Sensors, Raspberry Pi</p>
+                </div>
+                <div class="skill-card">
+                    <h3>LTspice</h3>
+                    <p>Circuit Simulation, Analog Design</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Smart Home IoT System</h3>
+                    <p>An IoT-based smart home automation system using Raspberry Pi and MQTT protocol for controlling lights, temperature, and security sensors remotely.</p>
+                    <a href="https://github.com/yourusername/smart-home-iot" class="project-link" target="_blank">View on GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>A responsive portfolio website with dark/light mode toggle and localStorage persistence, showcasing skills and projects.</p>
+                    <a href="https://github.com/yourusername/shelflife-portfolio" class="project-link" target="_blank">View on GitHub →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- External Data Demo Section -->
+        <section id="external-data" class="section">
+            <h2>External Data Demo</h2>
+            <div class="data-container">
+                <button id="loadDataBtn" class="load-data-btn">Load Data</button>
+                <div id="dataDisplay" class="data-display">
+                    <p class="info-message">Click the button to load user data from API</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p id="lastUpdated">Last updated: </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

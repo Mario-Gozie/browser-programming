@@ -1,0 +1,130 @@
+/* Add these styles to your existing CSS file */
+
+/* External Data Section Styles */
+.load-data-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.load-data-btn:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.load-data-btn:active {
+    transform: translateY(0);
+}
+
+body.dark .load-data-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+body.dark .load-data-btn:hover {
+    background-color: #ffb300;
+}
+
+.data-display {
+    margin-top: 1rem;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #28a745;
+    transition: background-color 0.3s ease;
+}
+
+body.dark .data-display {
+    background-color: #3a3a3a;
+    border-left-color: #ffc107;
+}
+
+.data-card {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.data-card h3 {
+    color: #28a745;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+body.dark .data-card h3 {
+    color: #ffc107;
+}
+
+.data-item {
+    margin-bottom: 0.75rem;
+    padding: 0.5rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+body.dark .data-item {
+    border-bottom-color: #4a4a4a;
+}
+
+.data-label {
+    font-weight: bold;
+    display: inline-block;
+    min-width: 120px;
+    color: #495057;
+}
+
+body.dark .data-label {
+    color: #adb5bd;
+}
+
+.data-value {
+    color: #212529;
+}
+
+body.dark .data-value {
+    color: #e0e0e0;
+}
+
+.loading-message {
+    color: #007bff;
+    font-style: italic;
+    padding: 1rem;
+    text-align: center;
+}
+
+.error-message {
+    color: #dc3545;
+    font-weight: bold;
+    padding: 1rem;
+    text-align: center;
+    background-color: #f8d7da;
+    border-radius: 5px;
+}
+
+body.dark .error-message {
+    background-color: #721c24;
+    color: #f8d7da;
+}
+
+.info-message {
+    color: #6c757d;
+    text-align: center;
+    padding: 1rem;
+    font-style: italic;
+}
